@@ -10,6 +10,13 @@ function updateProductName(index, newName){
 
 }
 
+function removeLastProduct(){
+  products.pop();
+}
+
+function addProduct(productName){
+  products.push(productName);
+}
 
 
 
