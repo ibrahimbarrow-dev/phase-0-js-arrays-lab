@@ -1,4 +1,11 @@
 // Write your code here
+const products = ["Laptop", "Phone", "Headphone", "Monitor"];
+
+function logFirstProduct(){
+  console.log(products[0]);
+}
+
+
 
 
 
