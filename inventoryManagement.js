@@ -5,6 +5,10 @@ function logFirstProduct(){
   console.log(products[0]);
 }
 
+function updateProductName(index, newName){
+  products[index] = newName;
+
+}
 
 
 
